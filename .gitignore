@@ -1,0 +1,9 @@
+node_modules/
+.env
+backend/.env
+frontend/.env
+backend/uploads/
+backend/.mongodb-binaries/
+frontend/dist/
+.DS_Store
+*.log

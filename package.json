@@ -1,0 +1,16 @@
+{
+  "name": "spicecraft-restaurant-system",
+  "version": "1.0.0",
+  "description": "Full-stack Restaurant Management and Offline Food Ordering System",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "start": "npm --prefix backend start",
+    "build": "npm --prefix frontend run build",
+    "seed:admin": "node backend/scripts/createAdmin.js",
+    "test:acceptance": "node backend/scripts/acceptanceTest.js"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}

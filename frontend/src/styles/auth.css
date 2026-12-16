@@ -1,0 +1,268 @@
+/* Completely Separate User Auth & Admin Auth Aesthetics */
+
+/* 1. Customer Auth Theme (Warm Hospitality) */
+.user-auth-page {
+  min-height: 100vh;
+  background: radial-gradient(circle at top left, #fef3e2 0%, #faf7f2 55%, #f2ebe1 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.user-auth-shell {
+  width: 100%;
+  max-width: 980px;
+  background: #ffffff;
+  border-radius: 24px;
+  overflow: hidden;
+  border: 1px solid var(--brand-border);
+  box-shadow: var(--shadow-lg);
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+}
+
+.user-auth-showcase {
+  position: relative;
+  background: linear-gradient(160deg, #9a3412 0%, #d95d24 55%, #c68b2c 100%);
+  color: #fff;
+  padding: 44px 36px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.user-auth-showcase h2 {
+  font-size: 2rem;
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+
+.user-auth-showcase p {
+  color: #ffedd5;
+  font-size: 0.95rem;
+}
+
+.auth-perk-list {
+  list-style: none;
+  padding: 0;
+  margin: 28px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.auth-perk-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+  color: #fff7ed;
+}
+
+.user-auth-form-panel {
+  padding: 42px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.auth-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--brand-muted);
+  margin-bottom: 20px;
+}
+
+.auth-back-link:hover {
+  color: var(--brand-primary);
+}
+
+.auth-title {
+  font-size: 1.75rem;
+  margin-bottom: 6px;
+}
+
+.auth-subtitle {
+  color: var(--brand-muted);
+  font-size: 0.92rem;
+  margin-bottom: 24px;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: var(--brand-espresso);
+}
+
+.form-input {
+  width: 100%;
+  padding: 11px 14px;
+  border-radius: 10px;
+  border: 1.5px solid var(--brand-border);
+  background: #fff;
+  font-size: 0.94rem;
+  color: var(--brand-espresso);
+  transition: border-color 0.2s ease;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: var(--brand-primary);
+}
+
+.auth-error {
+  background: #fef2f2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 0.86rem;
+  margin-bottom: 16px;
+}
+
+.auth-success {
+  background: #f0fdf4;
+  color: #166534;
+  border: 1px solid #bbf7d0;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 0.86rem;
+  margin-bottom: 16px;
+}
+
+.auth-row-links {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+  font-size: 0.86rem;
+}
+
+.auth-link {
+  color: var(--brand-primary);
+  font-weight: 600;
+}
+
+.auth-link:hover {
+  text-decoration: underline;
+}
+
+/* 2. Admin Auth Theme (Dark Slate Executive Command Portal) */
+.admin-auth-page {
+  min-height: 100vh;
+  background: radial-gradient(circle at top right, #1e293b 0%, #0f172a 60%, #020617 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  color: #f8fafc;
+}
+
+.admin-auth-card {
+  width: 100%;
+  max-width: 470px;
+  background: #111827;
+  border: 1px solid #334155;
+  border-radius: 22px;
+  padding: 40px 36px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.55);
+}
+
+.admin-auth-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(245, 158, 11, 0.14);
+  color: #fbbf24;
+  border: 1px solid rgba(245, 158, 11, 0.35);
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+}
+
+.admin-auth-card .auth-title {
+  color: #ffffff;
+}
+
+.admin-auth-card .auth-subtitle {
+  color: #94a3b8;
+}
+
+.admin-auth-card .form-label {
+  color: #e2e8f0;
+}
+
+.admin-auth-card .form-input {
+  background: #0f172a;
+  border-color: #334155;
+  color: #f8fafc;
+}
+
+.admin-auth-card .form-input:focus {
+  border-color: #f59e0b;
+}
+
+.admin-auth-card .auth-back-link {
+  color: #94a3b8;
+}
+
+.admin-auth-card .auth-back-link:hover {
+  color: #fbbf24;
+}
+
+.btn-admin-submit {
+  width: 100%;
+  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+  color: #0f172a;
+  font-weight: 700;
+  padding: 12px 18px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-size: 0.96rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.btn-admin-submit:hover:not(:disabled) {
+  filter: brightness(1.06);
+}
+
+.admin-security-note {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid #1e293b;
+  font-size: 0.8rem;
+  color: #64748b;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+@media (max-width: 820px) {
+  .user-auth-shell {
+    grid-template-columns: 1fr;
+  }
+  .user-auth-showcase {
+    padding: 28px 24px;
+  }
+  .user-auth-form-panel {
+    padding: 30px 24px;
+  }
+}
